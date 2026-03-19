@@ -1,4 +1,4 @@
-# Quickstart App
+# Quickstart App 1
 
 The quick start application is a **self-contained and runnable** example script that demonstrates authenticating, connecting to, administering, ingesting data into and querying Azure Data Explorer using the azure-kusto-python SDK.
 You can use it as a baseline to write your own first kusto client application, altering the code as you go, or copy code sections out of it into your app.
